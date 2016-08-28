@@ -1,6 +1,6 @@
 Welcome to the OmahaGirlsWhoCode wiki!
 
-This wiki is for coalition members of Girls Who Code clbus in Omaha who need to request or make changes to the omahagirlswhocode.com website.  Our site was developed using github pages.
+This wiki is for coalition members of Girls Who Code clubs in Omaha who need to request or make changes to the omahagirlswhocode.com website.  Our site was developed using github pages, but we have hosting through another source.
 
 You can request a change in a few ways:
 a) If you have been added to the team on Github, you can create a branch, update the site the way you need it for your team, and make a pull request to merge your changes to master.
