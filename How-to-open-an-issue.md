@@ -10,11 +10,9 @@ If no one has raised your issue yet, click the 'New Issue' button to the far rig
 
 Please provide the following information.
 
-a) Which browser you are using (name and version), especially if there is a bug
-b) What page you think needs to be updated
-c) What you expect the page to be, or want the page to be
-d) What it looks like new
+ 1. Which browser you are using (name and version), especially if there is a bug
+ 2. What page you think needs to be updated
+ 3. What you expect the page to be, or want the page to be
+ 4. What it looks like now
 
-Pictures, gifs, and links are all very helpful when you open an issue, and those are all very helpful to us.
-
-When others comment on this issue, you will be notified by email.
+Pictures, gifs, and links are all very helpful when you open an issue.  Thanks for sending information that will help us.  When others comment on this issue, you will be notified by email.

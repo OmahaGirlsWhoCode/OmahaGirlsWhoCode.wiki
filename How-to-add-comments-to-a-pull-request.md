@@ -4,4 +4,4 @@ If you are reviewing a pull request, you should write some comments back to the 
 
 Add a comment to a pull request by going to the bottom of the pull request.  A comment box is already open in edit mode.  You can add comments and hit the button to save them.  Everyone on the pull request is informed that there is a comment.
 
-<img src="add-comments-pull-request.png">
+<img src="add-comment-pull-request.png">

@@ -9,7 +9,7 @@ When you get there, pick the two branches you want to compare.  The first should
 Then you want to write a little bit about the changes you made.  Describe what they are and what problems you are trying to solve.  If you still have bugs in your branch and want help, this is a good place to document that.
 
 <img src="assets/make-pull-request-step3.png">
-[Tag](How-to-tag-someone-in-a-pull-request) the [OGWC web admin team members](), so they know there is a pull request that needs your help.  One of your team members should review your code.  You can start typing `@` and a pop-up box of your team members will appear for you to pick from.
+[Tag](How-to-tag-someone-in-a-pull-request) the [OGWC web admin team members](https://github.com/orgs/OmahaGirlsWhoCode/teams/ogwc-web-admins), so they know there is a pull request that needs your help.  One of your team members should review your code.  You can start typing `@` and a pop-up box of your team members will appear for you to pick from.
 
 <img src="assets/make-pull-request-step4.png">
 
